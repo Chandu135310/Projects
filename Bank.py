@@ -103,7 +103,7 @@ if __name__=="__main__":
         operations=("1.withdraw \n",
                     "2.deposit \n",
                     "3.transfer \n",
-                    "4.mint statement \n",
+                    "4.mini statement \n",
                     "5.balance Enquiry \n",
                     "6.logout \n",
                     )
